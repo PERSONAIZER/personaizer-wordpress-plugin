@@ -163,6 +163,7 @@ Use **Disconnect** to clear every credential and setting the plugin stored, whil
 
 = 3.1.6 =
 * Credits are ten times smaller: an answer costs 1 credit, an answer in a live call 2, a new persona 10, and plans hold ten times fewer credits for the same price. The PERSONAIZER page now reads every price from your account, so it always shows the current ones.
+* The chat widget is configured through `window.PersonaizerConfig`; a site that sets the earlier `window.PersonAIzerConfig` keeps working.
 
 = 3.1.5 =
 * First release on WordPress.org, with screenshots, banners and an expanded FAQ. The plugin lives in the `personaizer-chat` folder and updates through WordPress.org; if you installed an earlier zip, deactivate and delete it, then install this one and connect again.
