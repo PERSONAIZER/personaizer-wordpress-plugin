@@ -66,7 +66,7 @@ final class Embed {
 				'in_footer' => true,
 			)
 		);
-		wp_add_inline_script( 'personaizer-chat-widget', 'window.PersonAIzerConfig = ' . wp_json_encode( $cfg ) . ';', 'before' );
+		wp_add_inline_script( 'personaizer-chat-widget', 'window.PersonaizerConfig = ' . wp_json_encode( $cfg ) . ';', 'before' );
 		if ( $identify ) {
 			wp_add_inline_script(
 				'personaizer-chat-widget',
@@ -74,7 +74,7 @@ final class Embed {
 					'(function(c){c.identityTokenProvider=function(){' .
 					'return fetch(%s,{headers:{"X-WP-Nonce":%s},credentials:"same-origin"})' .
 					'.then(function(r){return r.ok?r.json():null;}).then(function(d){return d?d.token:null;})' .
-					'.catch(function(){return null;});};})(window.PersonAIzerConfig);',
+					'.catch(function(){return null;});};})(window.PersonaizerConfig);',
 					wp_json_encode( esc_url_raw( rest_url( 'personaizer/v1/identity-token' ) ) ),
 					wp_json_encode( wp_create_nonce( 'wp_rest' ) )
 				),
